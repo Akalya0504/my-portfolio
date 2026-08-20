@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akalya A | Java Full Stack Developer</title>
+<meta name="description" content="Portfolio of Akalya A, a Java Full Stack Developer skilled in Java, Spring Boot, SQL, JDBC and modern web technologies. B.Tech IT graduate ready to build real-world software.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <span class="brand-bracket">&lt;</span>Akalya<span class="brand-dot">.</span>A<span class="brand-bracket">/&gt;</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-nav>home</a>
+      <a href="#about" class="nav-link" data-nav>about</a>
+      <a href="#skills" class="nav-link" data-nav>skills</a>
+      <a href="#projects" class="nav-link" data-nav>projects</a>
+      <a href="#education" class="nav-link" data-nav>education</a>
+      <a href="#contact" class="nav-link" data-nav>contact</a>
+    </nav>
+
+    <a href="#contact" class="nav-cta">Let's talk</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- mobile menu overlay -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" class="mobile-link" data-nav>home</a>
+  <a href="#about" class="mobile-link" data-nav>about</a>
+  <a href="#skills" class="mobile-link" data-nav>skills</a>
+  <a href="#projects" class="mobile-link" data-nav>projects</a>
+  <a href="#education" class="mobile-link" data-nav>education</a>
+  <a href="#contact" class="mobile-link" data-nav>contact</a>
+</div>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg-glow"></div>
+  <div class="hero-inner">
+
+    <div class="hero-text">
+      <p class="eyebrow reveal"><span class="eyebrow-dash"></span>// currently building things in Java</p>
+      <h1 class="hero-title reveal">
+        Hi, I'm <span class="hero-name">Akalya&nbsp;A</span>
+      </h1>
+      <h2 class="hero-role reveal">
+        <span id="typedRole">Java Developer</span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-intro reveal">
+        A fresher Java Full Stack Developer who enjoys turning logic into working
+        software &mdash; from JDBC-backed applications to clean, responsive interfaces.
+        B.Tech IT graduate, curious by default, and always compiling new skills.
+      </p>
+
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="assets/Akalya_A_Resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+      </div>
+
+      <div class="hero-social reveal">
+        <a href="https://github.com/akalya0504" target="_blank" rel="noopener" aria-label="GitHub profile" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.5 0 12.3c0 5.44 3.44 10.05 8.21 11.68.6.11.82-.27.82-.6 0-.29-.01-1.07-.02-2.1-3.34.75-4.04-1.66-4.04-1.66-.55-1.42-1.34-1.8-1.34-1.8-1.1-.77.08-.76.08-.76 1.21.09 1.85 1.27 1.85 1.27 1.08 1.88 2.83 1.34 3.52 1.02.11-.8.42-1.34.77-1.65-2.67-.31-5.47-1.36-5.47-6.06 0-1.34.46-2.43 1.22-3.29-.12-.31-.53-1.56.12-3.25 0 0 1-.33 3.3 1.26a11.2 11.2 0 0 1 6 0c2.28-1.59 3.29-1.26 3.29-1.26.65 1.69.24 2.94.12 3.25.76.86 1.22 1.95 1.22 3.29 0 4.71-2.81 5.75-5.49 6.05.43.38.81 1.13.81 2.29 0 1.65-.02 2.98-.02 3.39 0 .33.22.72.83.6C20.57 22.34 24 17.74 24 12.3 24 5.5 18.63 0 12 0Z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/akalya-a-46730b261" target="_blank" rel="noopener" aria-label="LinkedIn profile" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.29 2.38 4.29 5.48v6.26ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="terminal-card">
+        <div class="terminal-topbar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+          <span class="terminal-title">Developer.java</span>
+        </div>
+        <div class="terminal-body">
+          <div class="avatar-frame">
+            <img src="./profilepic.png" alt="Portrait of Akalya A" class="avatar-img" onerror="this.parentElement.classList.add('avatar-fallback')">
+            <span class="avatar-initials">AA</span>
+          </div>
+          <pre class="code-block"><code><span class="tok-kw">public class</span> <span class="tok-class">Developer</span> {
+
+    <span class="tok-kw">private</span> String name = <span class="tok-str">"Akalya A"</span>;
+    <span class="tok-kw">private</span> String role = <span class="tok-str">"Full Stack Dev"</span>;
+    <span class="tok-kw">private</span> boolean curious = <span class="tok-kw">true</span>;
+
+    <span class="tok-kw">public void</span> <span class="tok-fn">buildSomething</span>() {
+        <span class="tok-comment">// always learning</span>
+        ship(passion + logic);
+    }
+}</code></pre>
+        </div>
+      </div>
+      <div class="steam s1"></div>
+      <div class="steam s2"></div>
+      <div class="steam s3"></div>
+    </div>
+
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span class="scroll-cue-line"></span>
+    scroll
+  </a>
+</section>
+
+<div class="brace-divider" aria-hidden="true">}</div>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <p class="section-label reveal">// About</p>
+    <h2 class="section-title reveal">Who I am, in short</h2>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>
+          I'm a final-year B.Tech Information Technology student who found her footing
+          in Java &mdash; the discipline of OOP, the predictability of a well-typed system,
+          and the satisfaction of a program that finally compiles clean.
+        </p>
+        <p>
+          My focus is the full stack: Java and Spring Boot on the backend, JDBC and SQL
+          for data, and HTML, CSS and JavaScript for interfaces people actually enjoy using.
+          I like projects that force me to connect those layers end to end.
+        </p>
+        <p class="objective">
+          <span class="objective-label">Career objective &mdash;</span> to join a team where I can
+          contribute as a Java Full Stack Developer, keep sharpening my backend fundamentals,
+          and grow into someone who ships reliable, well-structured software.
+        </p>
+      </div>
+
+      <div class="about-cards">
+        <div class="strength-card reveal">
+          <span class="strength-icon">{ }</span>
+          <h3>Strong OOP fundamentals</h3>
+          <p>Comfortable reasoning in classes, objects and clean structure &mdash; not just syntax.</p>
+        </div>
+        <div class="strength-card reveal">
+          <span class="strength-icon">⌁</span>
+          <h3>Fast, structured learner</h3>
+          <p>Picks up new frameworks methodically, then builds something real with them.</p>
+        </div>
+        <div class="strength-card reveal">
+          <span class="strength-icon">⛭</span>
+          <h3>Full-stack curiosity</h3>
+          <p>Equally happy debugging a query and polishing a UI interaction.</p>
+        </div>
+        <div class="strength-card reveal">
+          <span class="strength-icon">✓</span>
+          <h3>Detail-oriented</h3>
+          <p>Cares about edge cases, naming, and code that's easy for the next person to read.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="brace-divider flip" aria-hidden="true">{</div>
+
+<!-- ===== SKILLS ===== -->
+<section class="section section-alt" id="skills">
+  <div class="section-inner">
+    <p class="section-label reveal">// Skills</p>
+    <h2 class="section-title reveal">What I build with</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><span class="skill-group-index">01</span>Programming</h3>
+        <div class="skill-pill-row">
+          <div class="skill-pill" style="--lvl:88%"><span>Java</span><i></i></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><span class="skill-group-index">02</span>Frontend</h3>
+        <div class="skill-pill-row">
+          <div class="skill-pill" style="--lvl:80%"><span>HTML</span><i></i></div>
+          <div class="skill-pill" style="--lvl:78%"><span>CSS</span><i></i></div>
+          <div class="skill-pill" style="--lvl:72%"><span>JavaScript</span><i></i></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><span class="skill-group-index">03</span>Backend</h3>
+        <div class="skill-pill-row">
+          <div class="skill-pill" style="--lvl:75%"><span>JDBC</span><i></i></div>
+          <div class="skill-pill" style="--lvl:70%"><span>Spring Boot</span><i></i></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><span class="skill-group-index">04</span>Database</h3>
+        <div class="skill-pill-row">
+          <div class="skill-pill" style="--lvl:82%"><span>SQL</span><i></i></div>
+          <div class="skill-pill" style="--lvl:80%"><span>MySQL</span><i></i></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><span class="skill-group-index">05</span>Tools</h3>
+        <div class="skill-pill-row">
+          <div class="skill-pill" style="--lvl:78%"><span>Git</span><i></i></div>
+          <div class="skill-pill" style="--lvl:78%"><span>GitHub</span><i></i></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="brace-divider" aria-hidden="true">}</div>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section" id="projects">
+  <div class="section-inner">
+    <p class="section-label reveal">// Projects</p>
+    <h2 class="section-title reveal">Things I've shipped</h2>
+
+    <div class="project-grid">
+
+      <article class="project-card reveal">
+        <div class="project-card-top">
+          <span class="project-tag">Java · JDBC · MySQL</span>
+        </div>
+        <h3>Student Management System</h3>
+        <p>
+          A desktop-style application for managing student records &mdash; add, update,
+          search and remove students &mdash; backed by a real MySQL database through JDBC,
+          with input validation and clean separation between UI and data logic.
+        </p>
+        <ul class="project-features">
+          <li>CRUD operations on live database records</li>
+          <li>JDBC connection handling &amp; prepared statements</li>
+          <li>Basic validation &amp; error handling</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/akalya0504/student-management-system" target="_blank" rel="noopener" class="btn btn-small">GitHub</a>
+          <a href="#" class="btn btn-small btn-outline">Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-card-top">
+          <span class="project-tag">Java · MySQL</span>
+        </div>
+        <h3>Interview Preparation App</h3>
+        <p>
+          A Java console/desktop app that stores and quizzes interview questions by
+          topic and difficulty, pulling question banks from MySQL so content can grow
+          without touching code.
+        </p>
+        <ul class="project-features">
+          <li>Topic-wise question bank in MySQL</li>
+          <li>Randomised quiz &amp; score tracking</li>
+          <li>Modular, OOP-driven code structure</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/akalya0504/interview-prep-app" target="_blank" rel="noopener" class="btn btn-small">GitHub</a>
+          <a href="#" class="btn btn-small btn-outline">Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-card-top">
+          <span class="project-tag">HTML · CSS · JavaScript</span>
+        </div>
+        <h3>Responsive Portfolio Website</h3>
+        <p>
+          This very site &mdash; a hand-built, framework-free portfolio focused on
+          responsive layout, accessible navigation and smooth scroll-triggered
+          animation using vanilla JavaScript.
+        </p>
+        <ul class="project-features">
+          <li>Fully responsive, mobile-first layout</li>
+          <li>Intersection Observer scroll animations</li>
+          <li>Accessible, keyboard-friendly navigation</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/akalya0504/portfolio-website" target="_blank" rel="noopener" class="btn btn-small">GitHub</a>
+          <a href="#" class="btn btn-small btn-outline">Live Demo</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<div class="brace-divider flip" aria-hidden="true">{</div>
+
+<!-- ===== EDUCATION / EXPERIENCE ===== -->
+<section class="section section-alt" id="education">
+  <div class="section-inner">
+    <p class="section-label reveal">// Education</p>
+    <h2 class="section-title reveal">Timeline</h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2022 &ndash; 2026</span>
+          <h3>B.Tech, Information Technology</h3>
+          <p>Sri Ramanujar Engineering College</p>
+          <span class="timeline-badge">CGPA: 8.05</span>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Ongoing</span>
+          <h3>Self-driven Java &amp; Full Stack Training</h3>
+          <p>
+            Independent study and project-based practice in Core Java, OOP, Spring Boot,
+            JDBC and SQL, applied directly through personal projects rather than tutorials alone.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Ongoing</span>
+          <h3>Technical Interview Preparation</h3>
+          <p>
+            Regular practice on data structures, OOP concepts and SQL queries, built and
+            tracked using my own Interview Preparation App.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="brace-divider" aria-hidden="true">}</div>
+
+<!-- ===== CONTACT ===== -->
+<section class="section" id="contact">
+  <div class="section-inner">
+    <p class="section-label reveal">// Contact</p>
+    <h2 class="section-title reveal">Let's build something</h2>
+    <p class="contact-sub reveal">
+      Open to Java Full Stack Developer roles and internships &mdash; reach out and
+      I'll get back to you soon.
+    </p>
+
+    <div class="contact-grid">
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a bit more..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-side reveal">
+        <a href="https://github.com/akalya0504" target="_blank" rel="noopener" class="contact-link-card">
+          <span class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.5 0 12.3c0 5.44 3.44 10.05 8.21 11.68.6.11.82-.27.82-.6 0-.29-.01-1.07-.02-2.1-3.34.75-4.04-1.66-4.04-1.66-.55-1.42-1.34-1.8-1.34-1.8-1.1-.77.08-.76.08-.76 1.21.09 1.85 1.27 1.85 1.27 1.08 1.88 2.83 1.34 3.52 1.02.11-.8.42-1.34.77-1.65-2.67-.31-5.47-1.36-5.47-6.06 0-1.34.46-2.43 1.22-3.29-.12-.31-.53-1.56.12-3.25 0 0 1-.33 3.3 1.26a11.2 11.2 0 0 1 6 0c2.28-1.59 3.29-1.26 3.29-1.26.65 1.69.24 2.94.12 3.25.76.86 1.22 1.95 1.22 3.29 0 4.71-2.81 5.75-5.49 6.05.43.38.81 1.13.81 2.29 0 1.65-.02 2.98-.02 3.39 0 .33.22.72.83.6C20.57 22.34 24 17.74 24 12.3 24 5.5 18.63 0 12 0Z"/></svg>
+          </span>
+          <span>
+            <strong>GitHub</strong>
+            <em>github.com/akalya0504</em>
+          </span>
+        </a>
+        <a href="https://www.linkedin.com/in/akalya-a-46730b261" target="_blank" rel="noopener" class="contact-link-card">
+          <span class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.29 2.38 4.29 5.48v6.26ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+          </span>
+          <span>
+            <strong>LinkedIn</strong>
+            <em>linkedin.com/in/akalya-a-46730b261</em>
+          </span>
+        </a>
+        <a href="mailto:akalyaakal0504@gmail.com" class="contact-link-card">
+          <span class="social-icon">✉</span>
+          <span>
+            <strong>Email</strong>
+            <em>akalyaakal0504@gmail.com</em>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p>&copy; 2026 Akalya A. Built line by line.</p>
+    <div class="footer-social">
+      <a href="https://github.com/akalya0504" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+      <a href="https://www.linkedin.com/in/akalya-a-46730b261" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+      <a href="mailto:akalyaakal0504@gmail.com" aria-label="Email">Email</a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
